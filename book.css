@@ -3043,3 +3043,61 @@ ul.type-list {
     height: 9px;
   }
 }
+
+/* ===== Кнопка возврата к карте Беларуси ===== */
+.back-to-main-map-btn {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px 8px 12px;
+  background: linear-gradient(135deg, #fff 0%, #fafafa 100%);
+  border: 1px solid rgba(192, 57, 43, 0.3);
+  border-radius: 30px;
+  font-family: "Playfair Display", "Georgia", serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b2818;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(192, 57, 43, 0.15);
+  transition: all 0.25s ease;
+  letter-spacing: 0.5px;
+}
+
+.back-to-main-map-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #c0392b 0%, #8b2818 100%);
+  color: #fff;
+  border-color: #8b2818;
+  box-shadow: 0 6px 20px rgba(192, 57, 43, 0.4);
+}
+
+.back-to-main-map-btn:hover svg {
+  stroke: #fff;
+}
+
+.back-to-main-map-btn svg {
+  flex-shrink: 0;
+  stroke: #c0392b;
+  transition: stroke 0.25s ease;
+}
+
+.back-to-main-map-btn:active {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 560px) {
+  .back-to-main-map-btn {
+    top: 12px;
+    left: 12px;
+    padding: 6px 12px 6px 10px;
+    font-size: 11px;
+  }
+  .back-to-main-map-btn svg {
+    width: 15px;
+    height: 15px;
+  }
+}
